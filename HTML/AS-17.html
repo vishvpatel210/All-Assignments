@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CodingGita University – Admission + Internet Survey Form</h1><br>
+
+    <p>Please fill out this application form completely. 
+Your admission will be considered along with the 
+internet usage survey for research purposes.
+</p><br>
+
+    <section>
+        <label for="Name">Full Name:</label>
+    <input type="text" id="Name" placeholder="Enter Your Full Name"><br><br>
+
+    <label for="Fname">Father’s Name:</label>
+    <input type="text" id="Fname"><br><br>
+
+    <label for="mname">mother’s Name:</label>
+    <input type="text" id="mname"><br><br>
+
+    <label for="email">Email:</label>
+    <input type="text" id="email" required><br><br>
+
+    <label for="num">Phone Number:</label>
+    <input type="text" id="num" min="6000000000" max="9999999999"><br><br>
+
+    <label for="dob">Date of Birth:</label>
+    <input type="number" id="dob"><br><br>
+
+    <fieldset>
+        <legend>
+            Gender
+        </legend>
+        <input type="radio" id="male" name="gen">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gen">
+        <label for="female">Female</label>
+    </fieldset><br><br>
+
+    <label for="nat">Nationality</label>
+    <select name="" id="nat">
+        <option value="">indian</option>
+        <option value="NRI"></option>
+    </select><br><br>
+
+    <input type="file" id="photo">
+    <label for="photo">Passport Size Photo</label><br><br>
+    </section>
+
+    <section>
+        <h2>Academic Details</h2><br><br>
+
+        <label for="que">Highest Qualification</label>
+        <select name="" id="que">
+            <option value="">Graduate</option>
+            <option value="">non Graduate</option>
+        </select><br><br>
+
+        <select name="" id="stream">
+            <option value="">CSE</option>
+            <option value="">Electrical Engineering</option>
+            <option value="">Meachanical</option>
+        </select><br><br>
+
+        <label for="pass">Year of Passing:</label>
+        <input type="date"><br><br>
+
+        <fieldset>
+            <legend>subject Studied</legend>
+            <input type="checkbox" id="phy">
+            <label for="phy">Physics</label>
+
+            <input type="checkbox" id="chem">
+            <label for="chem">Chemistry</label>
+
+            <input type="checkbox" id="maths">
+            <label for="maths">Maths</label>
+
+            <input type="checkbox" id="eng">
+            <label for="eng">English</label>
+        </fieldset><br><br>
+
+        <label for="cer">Certificate</label>
+        <input type="file" id="cer"><br><br>
+
+        <select name="" id="vi">
+        <option value="Mern Stack course">Mern Stack Course</option>
+        <option value="">DSA bootcamp</option>
+        <option value="">Web Development</option>
+    </select><br><br>
+
+        <fieldset>
+            <legend>Admission Category</legend>
+            <input type="radio" id="gen"name="cat">
+            <label for="gen">General</label>
+
+             <input type="radio" id="obc"name="cat">
+            <label for="obc">OBC</label>
+
+             <input type="radio" id="sc" name="cat">
+            <label for="sc">SC</label>
+
+             <input type="radio" id="st" name="cat">
+            <label for="st">ST</label>
+        </fieldset><br><br>
+
+     </section>
+
+     <section>
+        <h2> Internet Usage & Skills Survey</h2><br><br>
+
+        <label for="int">Internet Access? </label>
+        <input type="radio" id="yes" name="opt">
+        <label for="yes">YES</label>
+
+        <input type="radio" id="No" name="opt">
+        <label for="No">NO</label><br><br>
+
+        <label for="dev">Devices Used Daily</label>
+        <input type="checkbox" id="laptop">
+        <label for="laptop">Laptop</label>
+
+        <input type="checkbox" id="Mobile">
+        <label for="Mobile">Mobile</label>
+
+        <input type="checkbox" id="tab">
+        <label for="tab">Tablet</label>
+
+        <input type="checkbox" id="Des">
+        <label for="Des">Destop</label><br><br>
+
+        <label for="">Average Daily Usage:</label>
+        <select name="" id="">
+            <option value="">less than 1 hour</option>
+            <option value="">1-3 hour</option>
+            <option value="">3-6 hours</option>
+            <option value="">6+ hours</option>
+        </select><br><br>
+
+        <label for="">Preferred Study Time</label>
+        <input type="time"><br><br>
+
+        <label for="">Weekly Data Usage</label>
+        <input type="range" min="1" max="100"><br><br>
+
+        <label for="">Favorite Social Platform</label>
+        <input type="text" ><br><br>
+
+        <label for="">Skill</label>
+
+        <input type="checkbox" id="HTML">
+        <label for="HTML">HTML</label>
+
+        <input type="checkbox" id="CSS">
+        <label for="CSS">CSS</label>
+
+        <input type="checkbox" id="JS">
+        <label for="JS">JS</label>
+
+        <input type="checkbox" id="REACT">
+        <label for="REACT">REACT</label><br><br>
+
+        <label for="fil">Upload Internet Speed Test Screenshot</label>
+        <input type="file" id="fil"><br><br>
+
+        <label for="color">Favorite Color</label>
+        <input type="color"><br><br>
+
+        <label for="slider">Internet Satisfaction </label>
+        <input type="range" min="1" max="10"><br><br>
+
+        <label for="text">Why do you want to join CodingGita?</label>
+        <textarea name="" id="text" rows="10" cols="50" required aria-label=""></textarea><br><br>
+
+        <label for="text1">How has the Internet helped your education?</label>
+        <textarea name="" id="text1" rows="10" cols="50"></textarea><br><br>
+
+        <label for="text2">Would you recommend CodingGita to friends?</label>
+        <input type="radio" id="yes2" name="yn">
+        <label for="yes2">Yes</label>
+
+        <input type="radio" id="No2" name="yn">
+        <label for="No2">No</label><br><br>
+
+        <input type="checkbox" id="check">
+        <label for="check">I hereby declare that the information provided above is true to the best of my knowledge.</label><br><br>
+
+        <label for="sign">Upload Signature</label>
+        <input type="file" id="sign"><br><br>
+
+        <label for="dos">Date of Submission</label>
+        <input type="date" default="today" id="dos"><br><br>
+
+        <button arial-label="submit your application">Submit Application</button>
+
+        <button>Clear Form</button>
+
+
+
+
+
+     </section>
+
+
+</body>
+</html>
