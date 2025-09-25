@@ -1,0 +1,56 @@
+.container{
+    
+    border: black solid 3px;
+    height: 456px; 
+    width: 456px;
+    display: flex;
+    flex-wrap: wrap;
+
+    
+}
+
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    
+    border: black solid 1px;
+    width: 150px;
+    height: 150px;
+    margin: 2px;
+    margin: 0px;
+}
+
+#box2{
+    background-color: grey;
+}
+
+#box4{
+    background-color: grey;
+}
+
+#box6{
+    background-color: gray;
+}
+
+#box8{
+    background-color:grey;
+}
+
+
+.cell{
+    border: black solid 1px;
+    display: flex;
+    flex-wrap: wrap;
+    height: 48px;
+    width: 48px;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    font-weight: bold;
+}
+
+.main{
+    display: flex;
+    gap: 50px;
+}
+

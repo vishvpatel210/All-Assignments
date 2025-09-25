@@ -1,0 +1,26 @@
+p{
+    font-size: medium;
+    line-height: normal;
+}
+
+#site-title{
+    background-color: aqua;
+    color: black;
+    padding: 20px;
+}
+
+.muted{
+    color: gray;
+}
+
+.highlight{
+    background-color: yellow;
+}
+
+.highlight-text{
+    background-color:lightblue ;
+}
+
+#override.highlight-text{
+    background-color: yellow;
+}

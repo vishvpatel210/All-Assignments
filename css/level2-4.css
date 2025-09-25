@@ -1,0 +1,244 @@
+.container{
+    border: red solid 1px;
+    height: 603px;
+    width: 608px;
+    margin: auto;
+    margin-top: 60px;
+}
+
+.row1{
+    height: 240px;
+    width: 100%;
+    
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.red_box{
+    border: red solid 30px;
+    height: 180px;
+    width: 180px;
+    
+}
+
+.redcircle{
+    height: 40px;
+    width: 40px;
+    border: red solid ;
+    border-radius: 50%;
+    margin: 20px;
+    float: left;
+    
+}
+
+.cell_green{
+    border: black 1px solid;
+    height: 240px;
+    width: 126px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cell{
+    border: black 1px solid ;
+    height: 38px;
+    width: 40px;
+}
+
+#green{
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
+
+.green_box{
+    border: green solid 30px;
+    height: 180px;
+    width: 180px;
+    
+}
+
+.greencircle{
+    height: 40px;
+    width: 40px;
+    border: green solid ;
+    border-radius: 50%;
+    margin: 20px;
+    float: left;
+    
+}
+
+.row2{
+    
+    height: 120px;
+    width: 100%;
+     display: flex;
+    flex-wrap: wrap;
+}
+
+.cell_red{
+    
+    height: 126px;
+    width: 240px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cell2{
+     border: black 1px solid ;
+    height: 40px;
+    width: 38px;
+}
+
+#red{
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+
+
+.midbox{
+    border: black solid 1px;
+    height: 124px;
+    width: 124px;
+}
+
+.triangle_green{
+    width: 0;
+    height: 0;
+    border-left: 500px solid transparent;
+    border-right: 500px solid transparent;
+    border-top: 80 px solid green;
+}
+
+.triangle_green{
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-top: 100px solid green;
+}
+
+.triangle_green{
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-top: 100px solid green;
+}
+
+.triangle_green{
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-top: 100px solid green;
+}
+
+
+
+
+
+.cell_yellow{
+    
+    height: 126px;
+    width: 240px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cell3{
+     border: black 1px solid ;
+    height: 40px;
+    width: 38px;
+    
+}
+
+
+#yellow{
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+
+}
+
+
+
+
+
+
+
+.row3{
+    height: 240px;
+    width: 100%;
+    border: solid black 1px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.blue_box{
+    border:  blue solid 30px;
+    height: 180px;
+    width: 180px;
+    
+}
+
+.bluecircle{
+    height: 40px;
+    width: 40px;
+    border: blue solid ;
+    border-radius: 50%;
+    margin: 20px;
+    float: left;
+    
+}
+
+.cell_blue{
+    border: black 1px solid;
+    height: 241px;
+    width: 123px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cell1{
+    border: black 1px solid ;
+    height: 38px;
+    width: 39px;
+}
+
+#blue{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.yellow_box{
+    border: yellow solid 30px;
+    height: 180px;
+    width: 180px;
+    
+}
+
+.yellowcircle{
+    height: 40px;
+    width: 40px;
+    border: yellow solid ;
+    border-radius: 50%;
+    margin: 20px;
+    float: left;
+    
+}
+
+
+

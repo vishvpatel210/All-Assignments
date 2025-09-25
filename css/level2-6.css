@@ -1,0 +1,19 @@
+.back-img{
+    background-image: url(./backgroud.png);
+    background-size: cover;
+    height: 1000px;
+    
+    background-repeat: no-repeat;
+    
+}
+
+.logo{
+    display: flex;
+    justify-content: end;
+    margin-top: 25px;
+}
+
+.div1{
+    color: black;
+    
+}

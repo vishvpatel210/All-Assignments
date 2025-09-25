@@ -1,0 +1,17 @@
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+    background: light;
+}
+
+.box{
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    
+}
+
+.box:hover{
+    background-color: aqua;
+}
