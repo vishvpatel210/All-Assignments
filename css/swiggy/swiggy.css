@@ -1,0 +1,91 @@
+.contain{
+    height: 1000px;
+    width: 1000px;
+    
+    
+    margin: 0px auto;
+}
+.row1{
+    display: flex;
+    margin-top: 20px;
+}
+
+.div1{
+    height: 40px;
+    width: 40px;
+    background-color: yellowgreen;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.div1 img{
+   height: 20px;
+   width: 20px;
+
+}
+
+.div2 .loc{
+    color: yellowgreen;
+    font-size: medium;
+}
+
+.div2 .area{
+    color: grey;
+    font-size: small;
+}
+
+.location{
+    display: flex;
+    gap: 8px;
+
+}
+
+.pro img{
+    height: 40px;
+    width: 40px;
+}
+
+.profile{
+    margin-left: 780px;
+}
+
+.search{
+    display: flex;
+}
+
+.search input{
+    height: 40px;
+    width: 1000px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+/* .search img{
+    height: 40px;
+    
+    
+} */
+
+.bluebox{
+    background-color: blue;
+    height:350px ;
+    width: 1000px;
+    border-radius: 5px;
+    
+}
+
+.bluebox #img1{
+    margin-left: 350px;    
+}
+
+.bluebox #img2{
+    margin-left: 10px;
+    margin-top: 35px;
+}
+
+
+
